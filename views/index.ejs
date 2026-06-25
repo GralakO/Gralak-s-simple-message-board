@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title><%= title %></title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <h1><%= title %></h1>
+    
+    <div class="dialogue-box">
+        <ul>
+            <% message.forEach((msg, index) => { %>
+                <li>
+                    <strong>* <%= msg.user %>:</strong> "<%= msg.text %>" 
+                    <br>
+                    <em>(<%= msg.added %>)</em>
+                    <br>
+                    <a href="/message/<%= index %>">[CHECK MESSAGE]</a>
+                </li>
+                <br> <% }) %>
+        </ul>
+    </div>
+    
+    <a href="/new" style="color: #FFFF00;">[ ♥ ADD NEW MESSAGE ]</a>
+</body>
+</html>

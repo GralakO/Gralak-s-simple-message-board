@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title><%= title %></title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <h1>Message Details</h1>
+    
+    <h2>Author: <%= message.user %></h2>
+    <p><strong>Message:</strong> <%= message.text %></p>
+    <p><em>Posted on: <%= message.added.toString() %></em></p>
+    
+    <a href="/">Back to Messageboard</a>
+</body>
+</html>
